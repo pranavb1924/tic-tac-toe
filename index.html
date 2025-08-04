@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+    <div id="welcome-box">
+    <h1>WELCOME!</h1>
+    </div>
+    <br>
+      <div id="currentPlayerIndicator">
+        <h3 id="currentPlayer">PLAYER ONE PLEASE MAKE A MOVE</h3>
+      </div>
+      
+
+    <br>
+    <div id="game-box">
+        <div id="game-grid">
+        <button class="game-button" id="top-left" onclick="handleClick('top-left')">-</button>
+        <button class="game-button" id="top-center" onclick="handleClick('top-center')">-</button>
+        <button class="game-button" id="top-right" onclick="handleClick('top-right')">-</button>
+        <br>
+        <button class="game-button" id="middle-left" onclick="handleClick('middle-left')">-</button>
+        <button class="game-button" id="middle-center" onclick="handleClick('middle-center')">-</button>
+        <button class="game-button" id="middle-right" onclick="handleClick('middle-right')">-</button>
+        <br>
+        <button class="game-button" id="bottom-left" onclick="handleClick('bottom-left')">-</button>
+        <button class="game-button" id="bottom-center" onclick="handleClick('bottom-center')">-</button>
+        <button class="game-button" id="bottom-right" onclick="handleClick('bottom-right')">-</button>
+        <br>
+        </div>
+        <div id="controls">
+            <button id="restart-button" onclick="restart()">RESTART</button>
+        </div>
+    </div>
+
+</body>
+<script src="script.js"></script>
+</html>
